@@ -1,0 +1,19 @@
+company_name: MAERSK
+bl_number: '231325405'
+shipper: XXXX
+port_of_loading: XXXX
+port_of_discharge: XXXX
+place_of_acceptance: XXXX
+place_of_delivery: XXXX
+shipped_on_board_date: XXXX
+vessel_name: XXXX
+voyage_number: XXXX
+mark: MAERSK ROUBAIX
+container_numbers:
+- TCKU6883161
+- MRKU3988730
+- MRKU9330946
+- MRKU2331059
+- CAIU7229324
+- MRSU6312050
+lots: N/A
