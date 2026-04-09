@@ -1,3 +1,5 @@
+name: document_data_extractor
+
 services:
   db:
     image: postgres:16-alpine
@@ -14,6 +16,8 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
+    ports: # must be removed in production
+      - "5432:5432"
 
   backend:
     build: ./backend
