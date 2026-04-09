@@ -15,7 +15,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import DeclarativeBase, relationship
-from uuid7 import uuid7
+from uuid_extensions import uuid7
 
 
 class Base(DeclarativeBase):
@@ -70,7 +70,8 @@ class FileContent(Base):
 
     id = Column(UUID(as_uuid=True), primary_key=True, default=new_uuid7)
     file_id = Column(
-        UUID(as_uuid=True), ForeignKey("files.id"), nullable=False, unique=True, index=True
+        UUID(as_uuid=True), ForeignKey("files.id"), nullable=False,
+        unique=True, index=True
     )
     content = Column(Text, nullable=False)
     extraction_type = Column(
