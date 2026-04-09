@@ -29,6 +29,8 @@ I have made the following choices:
 - MCP of holoviz was certainly useless, it costed me about 30 US cents to generate CLAUDE.md using this MCP.
 - The goal of the product is actually already solved by common AI chats, including chatgpt, claude.ai, Mistral's Le Chat, by simply uploading the file and adding the expected schematics. For the sake of the exercice, I am of course still doing the exercise.
 - I have decided not to work on accuracy considerations given that I have spent the most time on the architecture and the code structure. Then on debugging what Claude generated (see next chapter). Accuracy must be designed and I have little knowledge of litterature on that topic.
+- Concerning the latter, I would guess that it would be necessary to generate a set of labeled documents (maybe 20) of various types with associated schemas, and then test selected models on them, and define a metric depending on the ̀`diff` of the generated YAML. This could also be automated to track how changes from model provider side would generate a drift in quality.
+- I haven't tested the application on other documents (and document types) than the two documents provided. The generated subfunctions within `_extract_content` seems correct.
 
 ## Debugging tasks
 
