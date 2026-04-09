@@ -248,7 +248,11 @@ async def _call_llm(content: str, schema: dict) -> dict:
         messages=[{"role": "user", "content": prompt}],
         response_format={"type": "json_object"},
     )
-    return json.loads(response.choices[0].message.content)
+    raw_content = response.choices[0].message.content
+    if raw_content.startswith("```"):
+        raw_content = "\n".join(raw_content.split("\n")[1:-1])
+    data = json.loads(raw_content)
+    return data
 
 
 async def extract_structured_data(
