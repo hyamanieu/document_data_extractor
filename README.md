@@ -2,6 +2,8 @@
 
 Extracts structured data from documents (PDF, Word, Excel, CSV, plain text) using AI models.
 
+Notes on the building of the app can be found in [NOTES.MD](./NOTES.md). The instruction give to claude to lay out the architecture of the app can be found in [ARCHI.md](./ARCHI.md).
+
 ## Prerequisites
 
 - Docker and Docker Compose
